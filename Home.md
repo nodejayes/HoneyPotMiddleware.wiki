@@ -32,7 +32,7 @@ var cfg = {
 * apikey => projecthoneypot.org API Key
 * blacklistpath => Path to the Blacklistfile
 * whitelistpath => Path to the Whitelistfile
-* maxtimeonlist => Time in milliseconds when the entry on White-/Blacklist was removed (in this Example 10 Minutes)
+* maxtimeonlist => Time in milliseconds when the entry on White-/Blacklist was removed (in this Example 1 Minutes)
 
 <h2>Example Express</h2>
 
