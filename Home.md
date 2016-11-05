@@ -22,7 +22,7 @@ It also sends the IP to the projecthoneypot DNS Server and fires the callback wh
 
 <pre>
 var cfg = {
-  "apikey": "judjzllkdhuq",
+  "apikey": "<paste your API Key here>",
   "blacklistpath": "blacklist.list",
   "whitelistpath": "whitelist.list",
   "maxtimeonlist": 60000
